@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "eyebrow": "Wuxia Open-World Action Adventure",
+    "headline_1": "Forge Your Legend in a",
+    "headline_2": "World of Blades and Wind",
+    "subheadline": "Step into tenth-century China as a young sword master and carve your own path through a living Wuxia world of freedom, mystery, and cinematic combat.",
+    "cta": "Play Free on Windows PC",
+    "tags": ["Free to Play", "Open-World Wuxia", "Solo or Co-Op"],
+    "scroll": "Discover"
+  },
+  "features": {
+    "eyebrow": "Why This Game Hits Different",
+    "headline_1": "Built for Legends,",
+    "headline_2": "Not Tourists",
+    "subheadline": "Four reasons this world pulls you in and refuses to let go.",
+    "items": [
+      {
+        "title": "Fluid Wuxia Combat",
+        "description": "Master a fighting style that feels fast, elegant, and deadly. Switch between melee, ranged, and stealth-based approaches with weapons like swords, spears, dual blades, bows, fans, and umbrellas."
+      },
+      {
+        "title": "A Living Open World",
+        "description": "Explore bustling cities, hidden temples, forgotten tombs, forests, and ancient roads across more than 20 distinct regions. The world shifts with time, weather, and your choices, turning every journey into something personal."
+      },
+      {
+        "title": "Freedom Beyond the Main Path",
+        "description": "This is not a game that traps you in one narrow route. Choose how you explore, who you become, and what kind of legend you leave behind."
+      },
+      {
+        "title": "Solo or Shared Adventure",
+        "description": "Follow a narrative-driven solo journey or team up with up to four players in co-op. Join deeper social systems through guilds, group activities, and shared adventures when you want more than a solo path."
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": "See It in Motion",
+    "headline_1": "Every Encounter Feels Like a",
+    "headline_2": "Wuxia Film",
+    "subheadline": "Move across rooftops, clash blades in cinematic duels, and turn every battle into a display of skill, timing, and style."
+  },
+  "exploration": {
+    "eyebrow": "A World Worth Staying In",
+    "headline_1": "More Than a Map.",
+    "headline_2": "A World That Breathes.",
+    "subheadline_1": "From lantern-lit cities to quiet shrines hidden in the wild, the world is filled with places that feel alive, layered, and worth chasing.",
+    "subheadline_2": "With thousands of points of interest, dynamic environments, and authentic activities woven into the world, curiosity is constantly rewarded.",
+    "stats": [
+      { "value": "20+", "label": "Distinct Regions" },
+      { "value": "1,000s", "label": "Points of Interest" }
+    ]
+  },
+  "identity": {
+    "eyebrow": "Become More Than a Wanderer",
+    "headline_1": "Uncover the Truth Behind Your",
+    "headline_2": "Identity",
+    "subheadline": "Shape your own path, and let the wind carry your name farther with every step.",
+    "items": [
+      "Forge your own legend",
+      "Master cinematic martial arts",
+      "Discover ancient secrets"
+    ]
+  },
+  "social": {
+    "eyebrow": "Play Your Way",
+    "headline_1": "Solo or Shared",
+    "headline_2": "Adventure",
+    "subheadline": "Follow a narrative-driven solo journey or team up with up to four players in co-op.",
+    "items": [
+      {
+        "title": "Solo Journey",
+        "description": "Immerse yourself in a deep, narrative-driven experience where your choices shape the world around you."
+      },
+      {
+        "title": "4-Player Co-Op",
+        "description": "Team up with friends to explore, fight, and uncover secrets together in a seamless shared world."
+      },
+      {
+        "title": "Guilds & Activities",
+        "description": "Join deeper social systems through guilds, group activities, and shared adventures when you want more than a solo path."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Frequently Asked Questions",
+    "headline_1": "Answers for the",
+    "headline_2": "Curious",
+    "items": [
+      {
+        "question": "Is Where Winds Meet free to play?",
+        "answer": "Yes. The core game, including the main story, open-world exploration, and combat systems, is entirely free to play. We believe in letting you experience the world without a paywall."
+      },
+      {
+        "question": "Is it only about combat?",
+        "answer": "Not at all. While combat is deep and cinematic, the game is equally focused on exploration, solving mysteries, interacting with dynamic environments, and uncovering the truth behind your identity."
+      },
+      {
+        "question": "Can I play solo?",
+        "answer": "Absolutely. You can experience the entire narrative and explore the vast open world as a solo player. The game is designed to be a deeply personal journey if you choose to play alone."
+      },
+      {
+        "question": "Can I play with friends?",
+        "answer": "Yes. You can team up with up to four players in co-op mode to take on challenges, explore regions, and share the adventure. There are also deeper social systems like guilds for larger group activities."
+      },
+      {
+        "question": "What makes it feel different from other open-world RPGs?",
+        "answer": "Where Winds Meet focuses heavily on authentic Wuxia fantasy—fluid, stylish combat, unparalleled freedom of movement (like running on water and rooftops), and a world that dynamically reacts to time, weather, and your choices."
+      }
+    ]
+  },
+  "footer": {
+    "eyebrow": "Your Legend Does Not Start Later",
+    "headline_1": "Enter a Free-to-Play",
+    "headline_2": "Wuxia World",
+    "subheadline": "Experience combat, discovery, freedom, and story — and begin shaping a legend that feels entirely your own.",
+    "cta": "Play Free on Windows PC",
+    "tags": ["Free to Play", "Open-World Wuxia", "Solo or Co-Op"],
+    "copyright": "Where Winds Meet. All rights reserved.",
+    "links": ["Privacy Policy", "Terms of Service", "Support"]
+  },
+  "navbar": {
+    "links": ["Features", "World", "FAQ"],
+    "cta": "Play Free"
+  }
+}

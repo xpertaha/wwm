@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "eyebrow": "Hành Động Phiêu Lưu Thế Giới Mở Võ Hiệp",
+    "headline_1": "Kiến Tạo Huyền Thoại Trong",
+    "headline_2": "Thế Giới Của Đao Kiếm Và Gió",
+    "subheadline": "Bước vào Trung Hoa thế kỷ thứ 10 trong vai một kiếm khách trẻ tuổi và tự mở ra con đường của riêng mình qua một thế giới võ hiệp sống động với sự tự do, bí ẩn và những trận chiến đậm chất điện ảnh.",
+    "cta": "Chơi Miễn Phí Trên Windows PC",
+    "tags": ["Chơi Miễn Phí", "Thế Giới Mở Võ Hiệp", "Chơi Đơn Hoặc Co-Op"],
+    "scroll": "Khám Phá"
+  },
+  "features": {
+    "eyebrow": "Lý Do Tựa Game Này Khác Biệt",
+    "headline_1": "Dành Cho Những Huyền Thoại,",
+    "headline_2": "Không Phải Khách Du Lịch",
+    "subheadline": "Bốn lý do thế giới này sẽ cuốn hút bạn và không bao giờ buông tha.",
+    "items": [
+      {
+        "title": "Chiến Đấu Võ Hiệp Mượt Mà",
+        "description": "Làm chủ một phong cách chiến đấu nhanh, thanh thoát và chết chóc. Chuyển đổi linh hoạt giữa cận chiến, đánh xa và hành động lén lút với các vũ khí như kiếm, thương, song đao, cung, quạt và ô."
+      },
+      {
+        "title": "Thế Giới Mở Sống Động",
+        "description": "Khám phá những thành phố sầm uất, những ngôi đền ẩn giấu, những lăng mộ bị lãng quên, những khu rừng và những con đường cổ kính qua hơn 20 khu vực riêng biệt. Thế giới thay đổi theo thời gian, thời tiết và những lựa chọn của bạn, biến mỗi hành trình trở thành một trải nghiệm mang đậm dấu ấn cá nhân."
+      },
+      {
+        "title": "Tự Do Vượt Ngoài Lối Mòn",
+        "description": "Đây không phải là một trò chơi nhốt bạn vào một con đường chật hẹp. Hãy chọn cách bạn khám phá, người bạn sẽ trở thành và loại huyền thoại bạn để lại phía sau."
+      },
+      {
+        "title": "Phiêu Lưu Đơn Độc Hay Cùng Nhau",
+        "description": "Theo đuổi một hành trình chơi đơn theo cốt truyện hoặc lập nhóm với tối đa bốn người chơi trong chế độ co-op. Tham gia vào các hệ thống xã hội sâu sắc hơn thông qua bang hội, các hoạt động nhóm và những cuộc phiêu lưu chung khi bạn muốn nhiều hơn một con đường đơn độc."
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": "Chiêm Ngưỡng Chuyển Động",
+    "headline_1": "Mỗi Cuộc Chạm Trán Đều Giống Như",
+    "headline_2": "Một Bộ Phim Võ Hiệp",
+    "subheadline": "Di chuyển trên các mái nhà, chạm trán đao kiếm trong những cuộc đấu tay đôi đậm chất điện ảnh và biến mọi trận chiến thành một màn trình diễn của kỹ năng, thời cơ và phong cách."
+  },
+  "exploration": {
+    "eyebrow": "Một Thế Giới Đáng Để Nán Lại",
+    "headline_1": "Hơn Cả Một Bản Đồ.",
+    "headline_2": "Một Thế Giới Biết Thở.",
+    "subheadline_1": "Từ những thành phố rực rỡ ánh đèn lồng đến những ngôi đền yên tĩnh ẩn mình trong hoang dã, thế giới tràn ngập những nơi chốn mang lại cảm giác sống động, nhiều tầng lớp và đáng để theo đuổi.",
+    "subheadline_2": "Với hàng ngàn điểm thú vị, môi trường năng động và các hoạt động chân thực được dệt vào thế giới, sự tò mò của bạn sẽ liên tục được đền đáp.",
+    "stats": [
+      { "value": "20+", "label": "Khu Vực Riêng Biệt" },
+      { "value": "1,000s", "label": "Điểm Thú Vị" }
+    ]
+  },
+  "identity": {
+    "eyebrow": "Trở Thành Hơn Cả Một Kẻ Lang Thang",
+    "headline_1": "Khám Phá Sự Thật Đằng Sau",
+    "headline_2": "Thân Phận Của Bạn",
+    "subheadline": "Định hình con đường của riêng bạn, và để gió mang tên bạn đi xa hơn với mỗi bước chân.",
+    "items": [
+      "Kiến tạo huyền thoại của riêng bạn",
+      "Làm chủ võ thuật điện ảnh",
+      "Khám phá những bí mật cổ xưa"
+    ]
+  },
+  "social": {
+    "eyebrow": "Chơi Theo Cách Của Bạn",
+    "headline_1": "Phiêu Lưu Đơn Độc",
+    "headline_2": "Hay Cùng Nhau",
+    "subheadline": "Theo đuổi một hành trình chơi đơn theo cốt truyện hoặc lập nhóm với tối đa bốn người chơi trong chế độ co-op.",
+    "items": [
+      {
+        "title": "Hành Trình Đơn Độc",
+        "description": "Đắm mình vào một trải nghiệm sâu sắc, theo cốt truyện, nơi những lựa chọn của bạn định hình thế giới xung quanh."
+      },
+      {
+        "title": "Co-Op 4 Người",
+        "description": "Lập nhóm với bạn bè để khám phá, chiến đấu và cùng nhau khám phá những bí mật trong một thế giới chia sẻ liền mạch."
+      },
+      {
+        "title": "Bang Hội & Hoạt Động",
+        "description": "Tham gia vào các hệ thống xã hội sâu sắc hơn thông qua bang hội, các hoạt động nhóm và những cuộc phiêu lưu chung khi bạn muốn nhiều hơn một con đường đơn độc."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Câu Hỏi Thường Gặp",
+    "headline_1": "Giải Đáp Cho Những",
+    "headline_2": "Sự Tò Mò",
+    "items": [
+      {
+        "question": "Where Winds Meet có chơi miễn phí không?",
+        "answer": "Có. Trò chơi cốt lõi, bao gồm cốt truyện chính, khám phá thế giới mở và hệ thống chiến đấu, hoàn toàn miễn phí. Chúng tôi tin vào việc để bạn trải nghiệm thế giới mà không có rào cản trả phí."
+      },
+      {
+        "question": "Trò chơi chỉ có chiến đấu thôi sao?",
+        "answer": "Hoàn toàn không. Mặc dù chiến đấu rất sâu sắc và đậm chất điện ảnh, trò chơi cũng tập trung không kém vào việc khám phá, giải quyết những bí ẩn, tương tác với môi trường năng động và khám phá sự thật đằng sau thân phận của bạn."
+      },
+      {
+        "question": "Tôi có thể chơi một mình không?",
+        "answer": "Chắc chắn rồi. Bạn có thể trải nghiệm toàn bộ cốt truyện và khám phá thế giới mở rộng lớn với tư cách là một người chơi đơn. Trò chơi được thiết kế để trở thành một hành trình mang đậm tính cá nhân nếu bạn chọn chơi một mình."
+      },
+      {
+        "question": "Tôi có thể chơi với bạn bè không?",
+        "answer": "Có. Bạn có thể lập nhóm với tối đa bốn người chơi trong chế độ co-op để đối mặt với những thử thách, khám phá các khu vực và chia sẻ cuộc phiêu lưu. Ngoài ra còn có các hệ thống xã hội sâu sắc hơn như bang hội cho các hoạt động nhóm lớn hơn."
+      },
+      {
+        "question": "Điều gì làm cho nó khác biệt so với các game RPG thế giới mở khác?",
+        "answer": "Where Winds Meet tập trung mạnh mẽ vào võ hiệp kỳ ảo đích thực—chiến đấu mượt mà, phong cách, sự tự do di chuyển vô song (như chạy trên mặt nước và mái nhà), và một thế giới phản ứng linh hoạt với thời gian, thời tiết và những lựa chọn của bạn."
+      }
+    ]
+  },
+  "footer": {
+    "eyebrow": "Huyền Thoại Của Bạn Không Bắt Đầu Muộn Hơn",
+    "headline_1": "Bước Vào Thế Giới Võ Hiệp",
+    "headline_2": "Chơi Miễn Phí",
+    "subheadline": "Trải nghiệm chiến đấu, khám phá, tự do và cốt truyện — và bắt đầu định hình một huyền thoại mang đậm dấu ấn của riêng bạn.",
+    "cta": "Chơi Miễn Phí Trên Windows PC",
+    "tags": ["Chơi Miễn Phí", "Thế Giới Mở Võ Hiệp", "Chơi Đơn Hoặc Co-Op"],
+    "copyright": "Where Winds Meet. Đã đăng ký bản quyền.",
+    "links": ["Chính Sách Bảo Mật", "Điều Khoản Dịch Vụ", "Hỗ Trợ"]
+  },
+  "navbar": {
+    "links": ["Tính Năng", "Thế Giới", "FAQ"],
+    "cta": "Chơi Miễn Phí"
+  }
+}
